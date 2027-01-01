@@ -81,6 +81,13 @@ The task's own `sos_target.py` and `check.py` are not redistributed here (the ta
 gated on Hugging Face). Download them from the task package into `task_package/` at the
 repository root, or set `TASK_DIR` to the folder that contains them.
 
+## License
+
+Text and data in this repository (this README, `log.md`, `check_output.txt`,
+`submission/proof.json`) are released under the Creative Commons Attribution 4.0
+International license (CC BY 4.0). Code under `scripts/` is released under the Apache
+License 2.0 (Apache-2.0).
+
 ## Reproduction
 
 Install `numpy`, `scipy`, `cvxpy` and a supported SDP solver (CLARABEL is used here; local
